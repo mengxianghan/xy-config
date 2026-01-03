@@ -1,1 +1,1 @@
-export default {}
+export { createConfig } from './config'

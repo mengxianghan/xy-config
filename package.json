@@ -1,27 +1,26 @@
 {
-  "name": "npm-lib-template",
+  "name": "xy-config",
   "type": "module",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "",
   "author": {
-    "name": "author",
-    "email": "xxxx@qq.com"
+    "name": "mengxianghan",
+    "email": "mengxianghan@qq.com"
   },
   "license": "MIT",
-  "homepage": "https://github.com/mengxianghan/npm-lib-template#readme",
+  "homepage": "https://github.com/mengxianghan/xy-config#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mengxianghan/npm-lib-template.git"
+    "url": "https://github.com/mengxianghan/xy-config.git"
   },
   "bugs": {
-    "url": "https://github.com/mengxianghan/npm-lib-template/issues"
+    "url": "https://github.com/mengxianghan/xy-config/issues"
   },
   "keywords": [
-    "npm",
-    "rollup",
+    "config",
     "vite",
-    "lib",
-    "template"
+    "vue",
+    "react"
   ],
   "exports": {
     ".": {
@@ -49,6 +48,8 @@
   "scripts": {
     "dev": "vite",
     "build": "rollup -c",
+    "test": "vitest",
+    "publish": "pnpm build && npm publish",
     "prepare": "husky"
   },
   "publishConfig": {
@@ -84,8 +85,7 @@
   },
   "lint-staged": {
     "src/**/*.ts": [
-      "eslint",
-      "tsc -p tsconfig.json"
+      "eslint"
     ]
   }
 }

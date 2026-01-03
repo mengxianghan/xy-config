@@ -12,7 +12,7 @@ export default [
     output: [
       {
         file: 'dist/index.global.js',
-        name: 'myLib',
+        name: 'xyConfig',
         format: 'iife',
         plugins: [
           terser(),
@@ -38,6 +38,7 @@ export default [
         extensions: ['.ts'],
         presets: ['@babel/preset-env'],
       }),
+      terser(),
     ],
   },
   {
